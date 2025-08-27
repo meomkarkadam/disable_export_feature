@@ -1,1 +1,1 @@
-gt
+print("hello")
